@@ -1,0 +1,4 @@
+# Licencias del reproductor. Una linea por aparato: hash|caducidad
+# Vacia o 0 = de por vida.
+
+3083d2b07a2f5508|0
